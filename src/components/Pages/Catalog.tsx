@@ -1,0 +1,132 @@
+import React, { useState } from 'react';
+import { usePageTitle } from '../../hooks/usePageTitle';
+import { products } from '../../data/products';
+import { Product } from '../../types';
+
+interface CatalogProps {
+  onNavigate?: (page: string) => void;
+}
+
+const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
+  usePageTitle('Catalog buchete');
+  
+  const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [filteredProducts, setFilteredProducts] = useState<Product[]>(products);
+
+  const categories = [
+    { id: 'all', name: 'Toate produsele', count: products.length },
+    { id: 'nunta', name: 'Nunți', count: products.filter(p => p.category === 'nunta').length },
+    { id: 'botez', name: 'Botezuri', count: products.filter(p => p.category === 'botez').length },
+    { id: 'aniversare', name: 'Aniversări', count: products.filter(p => p.category === 'aniversare').length },
+    { id: 'cutii de flori', name: 'Cutii cu flori', count: products.filter(p => p.category === 'cutii de flori').length },
+    { id: 'buchete de zi', name: 'Buchete de zi', count: products.filter(p => p.category === 'buchete de zi').length }
+  ];
+
+  const handleCategoryChange = (category: string) => {
+    setSelectedCategory(category);
+    if (category === 'all') {
+      setFilteredProducts(products);
+    } else {
+      setFilteredProducts(products.filter(p => p.category === category));
+    }
+  };
+
+  const handleOrderClick = () => {
+    if (onNavigate) {
+      onNavigate('orders');
+    }
+  };
+
+  return (
+    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-amber-50">
+      {/* Hero Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center">
+            <h1 className="text-5xl font-bold text-stone-800 font-playfair mb-4">
+              Catalog <span className="text-amber-600">Buchete</span>
+            </h1>
+            <p className="text-xl text-stone-600 max-w-2xl mx-auto">
+              Descoperă colecția noastră de aranjamente florale elegante, 
+              create special pentru fiecare moment important din Suceava.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Category Filters */}
+      <section className="py-8 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-wrap justify-center gap-4">
+            {categories.map((category) => (
+              <button
+                key={category.id}
+                onClick={() => handleCategoryChange(category.id)}
+                className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
+                  selectedCategory === category.id
+                    ? 'bg-amber-600 text-white shadow-lg'
+                    : 'bg-stone-100 text-stone-700 hover:bg-amber-100 hover:text-amber-700'
+                }`}
+              >
+                {category.name} ({category.count})
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Products Grid */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {filteredProducts.map((product) => (
+              <div key={product.id} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <div className="relative overflow-hidden">
+                  <img 
+                    src={product.image} 
+                    alt={product.name}
+                    className="w-full h-64 object-contain bg-white hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute top-4 right-4">
+                    <span className="bg-amber-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                      {product.category.charAt(0).toUpperCase() + product.category.slice(1)}
+                    </span>
+                  </div>
+                </div>
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold text-stone-800 mb-2">{product.name}</h3>
+                  <div className="flex justify-center">
+                    <button 
+                      onClick={handleOrderClick}
+                      className="bg-amber-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-amber-700 transition-colors"
+                    >
+                      Comandă
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-16 bg-gradient-to-r from-amber-600 to-yellow-500">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold text-white font-playfair mb-4">
+            Nu ai găsit ce căutai?
+          </h2>
+          <p className="text-white text-xl mb-8 max-w-2xl mx-auto">
+            Creăm aranjamente personalizate pentru orice ocazie specială din Suceava. 
+            Contactează-ne pentru o consultație gratuită.
+          </p>
+          <button className="bg-white text-amber-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+            Contactează-ne
+          </button>
+        </div>
+      </section>
+    </main>
+  );
+};
+
+export default Catalog;
