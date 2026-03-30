@@ -50,11 +50,11 @@
 
 @layer utilities {
   .bg-gradient-luxury {
-    background: linear-gradient(135deg, #A0906E 0%, #D4AF37 50%, #7B4F3A 100%);
+    background: linear-gradient(135deg, #9F7AEA 0%, #F687B3 50%, #B83280 100%);
   }
   
   .text-gradient-luxury {
-    background: linear-gradient(135deg, #A0906E 0%, #D4AF37 50%, #7B4F3A 100%);
+    background: linear-gradient(135deg, #9F7AEA 0%, #F687B3 50%, #B83280 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

@@ -8,7 +8,7 @@ interface CatalogProps {
 }
 
 const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
-  usePageTitle('Catalog buchete');
+  usePageTitle('Catalog buchete și aranjamente florale Suceava');
   
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [filteredProducts, setFilteredProducts] = useState<Product[]>(products);
@@ -39,17 +39,17 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-amber-50">
+    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-rose-50">
       {/* Hero Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h1 className="text-5xl font-bold text-stone-800 font-playfair mb-4">
-              Catalog <span className="text-amber-600">Buchete</span>
+              Catalog <span className="text-rose-600">Buchete</span>
             </h1>
             <p className="text-xl text-stone-600 max-w-2xl mx-auto">
-              Descoperă colecția noastră de aranjamente florale elegante, 
-              create special pentru fiecare moment important din Suceava.
+              Descoperă colecția noastră de aranjamente florale de primăvară și buchete festive, 
+              perfecte pentru Paște și orice ocazie specială din Suceava.
             </p>
           </div>
         </div>
@@ -65,8 +65,8 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                 onClick={() => handleCategoryChange(category.id)}
                 className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
                   selectedCategory === category.id
-                    ? 'bg-amber-600 text-white shadow-lg'
-                    : 'bg-stone-100 text-stone-700 hover:bg-amber-100 hover:text-amber-700'
+                    ? 'bg-rose-600 text-white shadow-lg'
+                    : 'bg-stone-100 text-stone-700 hover:bg-rose-100 hover:text-rose-700'
                 }`}
               >
                 {category.name} ({category.count})
@@ -85,11 +85,11 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                 <div className="relative overflow-hidden">
                   <img 
                     src={product.image} 
-                    alt={product.name}
+                    alt={`${product.name} - Florăria Diva Suceava`}
                     className="w-full h-64 object-contain bg-white hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-4 right-4">
-                    <span className="bg-amber-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                    <span className="bg-rose-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
                       {product.category.charAt(0).toUpperCase() + product.category.slice(1)}
                     </span>
                   </div>
@@ -99,7 +99,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                   <div className="flex justify-center">
                     <button 
                       onClick={handleOrderClick}
-                      className="bg-amber-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-amber-700 transition-colors"
+                      className="bg-rose-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-rose-700 transition-colors"
                     >
                       Comandă
                     </button>
@@ -112,16 +112,19 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-amber-600 to-yellow-500">
+      <section className="py-16 bg-gradient-to-r from-rose-500 to-pink-400">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold text-white font-playfair mb-4">
             Nu ai găsit ce căutai?
           </h2>
           <p className="text-white text-xl mb-8 max-w-2xl mx-auto">
-            Creăm aranjamente personalizate pentru orice ocazie specială din Suceava. 
-            Contactează-ne pentru o consultație gratuită.
+            Creăm aranjamente personalizate de Paște și primăvară pentru orice ocazie. 
+            Contactează-ne pentru o consultație gratuită!
           </p>
-          <button className="bg-white text-amber-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+          <button 
+            onClick={() => onNavigate && onNavigate('contact')}
+            className="bg-white text-rose-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+          >
             Contactează-ne
           </button>
         </div>

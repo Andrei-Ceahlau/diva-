@@ -27,7 +27,7 @@ function App() {
       case 'contact':
         return <Contact />;
       default:
-        return <Home />;
+        return <Home onNavigate={setCurrentPage} />;
     }
   };
 
@@ -35,7 +35,7 @@ function App() {
     <div className="min-h-screen bg-stone-50">
       <Header currentPage={currentPage} onNavigate={setCurrentPage} />
       {renderPage()}
-      <Footer />
+      <Footer onNavigate={setCurrentPage} />
     </div>
   );
 }

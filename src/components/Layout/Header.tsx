@@ -25,7 +25,7 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
   return (
     <header className="bg-white shadow-lg sticky top-0 z-50">
       {/* Top bar */}
-      <div className="bg-gradient-to-r from-amber-600 to-yellow-500 text-white py-2">
+      <div className="bg-gradient-to-r from-rose-500 to-pink-400 text-white py-2">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center text-sm">
             <div className="flex items-center space-x-4">
@@ -48,15 +48,14 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
       {/* Main navigation */}
       <nav className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
-          {/* Logo */}
           <div 
             className="cursor-pointer group"
             onClick={() => handleNavigate('home')}
           >
-            <h1 className="text-3xl font-bold text-amber-600 font-playfair group-hover:text-amber-700 transition-colors">
+            <h1 className="text-3xl font-bold text-rose-600 font-playfair group-hover:text-rose-700 transition-colors">
               Florăria Diva
             </h1>
-            <p className="text-sm text-stone-600 -mt-1">Suceava</p>
+            <p className="text-sm text-stone-500 -mt-1">Suceava</p>
           </div>
 
           {/* Desktop Navigation */}
@@ -67,8 +66,8 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                 onClick={() => handleNavigate(item.id)}
                 className={`px-4 py-2 rounded-lg transition-all duration-300 font-medium ${
                   currentPage === item.id
-                    ? 'bg-amber-600 text-white'
-                    : 'text-stone-700 hover:bg-amber-50 hover:text-amber-600'
+                    ? 'bg-rose-600 text-white'
+                    : 'text-stone-700 hover:bg-rose-50 hover:text-rose-600'
                 }`}
               >
                 {item.name}
@@ -94,8 +93,8 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                 onClick={() => handleNavigate(item.id)}
                 className={`block w-full text-left px-4 py-3 rounded-lg transition-all duration-300 ${
                   currentPage === item.id
-                    ? 'bg-amber-600 text-white'
-                    : 'text-stone-700 hover:bg-amber-50 hover:text-amber-600'
+                    ? 'bg-rose-600 text-white'
+                    : 'text-stone-700 hover:bg-rose-50 hover:text-rose-600'
                 }`}
               >
                 {item.name}

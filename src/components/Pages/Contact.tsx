@@ -3,10 +3,10 @@ import { usePageTitle } from '../../hooks/usePageTitle';
 import { MapPin, Phone, Clock } from 'lucide-react';
 
 const Contact: React.FC = () => {
-  usePageTitle('Contact');
+  usePageTitle('Contact - Florăria Diva Suceava');
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-amber-50">
+    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-rose-50">
       {/* Hero Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
@@ -15,8 +15,8 @@ const Contact: React.FC = () => {
               Contactează-ne
             </h1>
             <p className="text-xl text-stone-600 max-w-2xl mx-auto">
-              Suntem aici pentru tine! Contactează Florăria Diva din Suceava 
-              pentru orice întrebare sau pentru a plasa o comandă personalizată.
+              Pregătește-ți masa de Paște cu cele mai frumoase flori! Sună-ne pentru comenzi 
+              de aranjamente festive, buchete de primăvară sau consultanță personalizată.
             </p>
           </div>
         </div>
@@ -29,8 +29,8 @@ const Contact: React.FC = () => {
             {/* Address Card */}
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
               <div className="flex justify-center mb-4">
-                <div className="bg-amber-100 p-4 rounded-full">
-                  <MapPin className="w-8 h-8 text-amber-600" />
+                <div className="bg-rose-100 p-4 rounded-full">
+                  <MapPin className="w-8 h-8 text-rose-600" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Adresa</h3>
@@ -44,25 +44,25 @@ const Contact: React.FC = () => {
             {/* Phone Card */}
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
               <div className="flex justify-center mb-4">
-                <div className="bg-amber-100 p-4 rounded-full">
-                  <Phone className="w-8 h-8 text-amber-600" />
+                <div className="bg-rose-100 p-4 rounded-full">
+                  <Phone className="w-8 h-8 text-rose-600" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Telefon</h3>
               <a 
                 href="tel:0742848493" 
-                className="text-amber-600 text-2xl font-bold hover:text-amber-700 transition-colors"
+                className="text-rose-600 text-2xl font-bold hover:text-rose-700 transition-colors"
               >
                 0742 848 493
               </a>
-              <p className="text-stone-600 mt-2">Sunați pentru comenzi și consultanță</p>
+              <p className="text-stone-600 mt-2">Comenzi de Paște și consultanță florală</p>
             </div>
 
             {/* Schedule Card */}
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
               <div className="flex justify-center mb-4">
-                <div className="bg-amber-100 p-4 rounded-full">
-                  <Clock className="w-8 h-8 text-amber-600" />
+                <div className="bg-rose-100 p-4 rounded-full">
+                  <Clock className="w-8 h-8 text-rose-600" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Program</h3>
@@ -79,7 +79,7 @@ const Contact: React.FC = () => {
             <div className="text-center mb-8">
               <h2 className="text-3xl font-bold text-stone-800 font-playfair mb-4">Găsește-ne în Suceava</h2>
               <p className="text-stone-600 text-lg">
-                Suntem situați în centrul orașului, ușor accesibili pentru toți clienții noștri
+                Vino să alegi personal cele mai frumoase flori de primăvară, direct din florăria noastră
               </p>
             </div>
             <div className="aspect-video bg-stone-200 rounded-lg overflow-hidden shadow-lg">
@@ -91,7 +91,7 @@ const Contact: React.FC = () => {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Localizare Florăria Diva Suceava"
+                title="Localizare Florăria Diva Suceava - Strada Universității"
               />
             </div>
           </div>
@@ -99,18 +99,18 @@ const Contact: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-amber-600 to-yellow-500">
+      <section className="py-20 bg-gradient-to-r from-rose-500 to-pink-400">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold text-white font-playfair mb-6">
             Vino să ne cunoști!
           </h2>
           <p className="text-white text-xl mb-8 max-w-3xl mx-auto">
-            Suntem în inima orașului Suceava, gata să creăm aranjamente 
-            florale perfecte pentru toate momentele tale speciale.
+            Suntem în inima orașului Suceava, gata să creăm aranjamente florale 
+            de Paște și primăvară, perfecte pentru sărbătorile și evenimentele tale.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <a href="tel:0742848493">
-              <button className="bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center space-x-2">
+              <button className="bg-white text-rose-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center space-x-2">
                 <Phone className="w-5 h-5" />
                 <span>Sună acum: 0742 848 493</span>
               </button>
@@ -120,7 +120,7 @@ const Contact: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors flex items-center space-x-2">
+              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-rose-600 transition-colors flex items-center space-x-2">
                 <MapPin className="w-5 h-5" />
                 <span>Vizitează-ne în Suceava</span>
               </button>
