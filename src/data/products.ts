@@ -138,5 +138,53 @@ export const products: Product[] = [
     name: "Buchet de Zi Clasic",
     category: 'buchete de zi',
     image: "/images/WhatsApp Image 2025-08-19 at 15.09.24.jpeg"
+  },
+  {
+    id: 24,
+    name: "Aranjament de Iarnă Festiv",
+    category: 'iarna',
+    image: "/images/iarna-1.jpeg"
+  },
+  {
+    id: 25,
+    name: "Buchet de Iarnă Elegant",
+    category: 'iarna',
+    image: "/images/iarna-2.jpeg"
+  },
+  {
+    id: 26,
+    name: "Coronița de Iarnă",
+    category: 'iarna',
+    image: "/images/iarna-3.jpeg"
+  },
+  {
+    id: 27,
+    name: "Aranjament de Crăciun",
+    category: 'iarna',
+    image: "/images/iarna-4.jpeg"
+  },
+  {
+    id: 28,
+    name: "Buchet de Sărbători",
+    category: 'iarna',
+    image: "/images/iarna-5.jpeg"
+  },
+  {
+    id: 29,
+    name: "Aranjament Festiv Special",
+    category: 'iarna',
+    image: "/images/iarna-6.jpeg"
+  },
+  {
+    id: 30,
+    name: "Buchet de Iarnă Premium",
+    category: 'iarna',
+    image: "/images/iarna-7.jpeg"
+  },
+  {
+    id: 31,
+    name: "Aranjament de Iarnă Lux",
+    category: 'iarna',
+    image: "/images/iarna-8.jpeg"
   }
 ];

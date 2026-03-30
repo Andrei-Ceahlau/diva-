@@ -19,7 +19,8 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
     { id: 'botez', name: 'Botezuri', count: products.filter(p => p.category === 'botez').length },
     { id: 'aniversare', name: 'Aniversări', count: products.filter(p => p.category === 'aniversare').length },
     { id: 'cutii de flori', name: 'Cutii cu flori', count: products.filter(p => p.category === 'cutii de flori').length },
-    { id: 'buchete de zi', name: 'Buchete de zi', count: products.filter(p => p.category === 'buchete de zi').length }
+    { id: 'buchete de zi', name: 'Buchete de zi', count: products.filter(p => p.category === 'buchete de zi').length },
+    { id: 'iarna', name: 'Iarnă', count: products.filter(p => p.category === 'iarna').length }
   ];
 
   const handleCategoryChange = (category: string) => {
