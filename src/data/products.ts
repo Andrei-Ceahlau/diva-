@@ -186,5 +186,107 @@ export const products: Product[] = [
     name: "Aranjament de Iarnă Lux",
     category: 'iarna',
     image: "/images/iarna-8.jpeg"
+  },
+  {
+    id: 32,
+    name: "Aranjament de Paște 1",
+    category: 'paste',
+    image: "/images/paste-1.jpeg"
+  },
+  {
+    id: 33,
+    name: "Aranjament de Paște 2",
+    category: 'paste',
+    image: "/images/paste-2.jpeg"
+  },
+  {
+    id: 34,
+    name: "Aranjament de Paște 3",
+    category: 'paste',
+    image: "/images/paste-3.jpeg"
+  },
+  {
+    id: 35,
+    name: "Aranjament de Paște 4",
+    category: 'paste',
+    image: "/images/paste-4.jpeg"
+  },
+  {
+    id: 36,
+    name: "Aranjament de Paște 5",
+    category: 'paste',
+    image: "/images/paste-5.jpeg"
+  },
+  {
+    id: 37,
+    name: "Aranjament de Paște 6",
+    category: 'paste',
+    image: "/images/paste-6.jpeg"
+  },
+  {
+    id: 38,
+    name: "Buchet Nupțial Colecție 1",
+    category: 'nunta',
+    image: "/images/nunta-altele-1.jpeg"
+  },
+  {
+    id: 39,
+    name: "Buchet Nupțial Colecție 2",
+    category: 'nunta',
+    image: "/images/nunta-altele-2.jpeg"
+  },
+  {
+    id: 40,
+    name: "Buchet Nupțial Colecție 3",
+    category: 'nunta',
+    image: "/images/nunta-altele-3.jpeg"
+  },
+  {
+    id: 41,
+    name: "Buchet Nupțial Colecție 4",
+    category: 'nunta',
+    image: "/images/nunta-altele-4.jpeg"
+  },
+  {
+    id: 42,
+    name: "Buchet Nupțial Colecție 5",
+    category: 'nunta',
+    image: "/images/nunta-altele-5.jpeg"
+  },
+  {
+    id: 43,
+    name: "Buchet Nupțial Colecție 6",
+    category: 'nunta',
+    image: "/images/nunta-altele-6.jpeg"
+  },
+  {
+    id: 44,
+    name: "Buchet Nupțial Colecție 7",
+    category: 'nunta',
+    image: "/images/nunta-altele-7.jpeg"
+  },
+  {
+    id: 45,
+    name: "Buchet Nupțial Colecție 8",
+    category: 'nunta',
+    image: "/images/nunta-altele-8.jpeg"
+  },
+  {
+    id: 46,
+    name: "Buchet Nupțial Colecție 9",
+    category: 'nunta',
+    image: "/images/nunta-altele-9.jpeg"
+  },
+  {
+    id: 47,
+    name: "Buchet Nupțial Colecție 10",
+    category: 'nunta',
+    image: "/images/nunta-altele-10.jpeg"
+  },
+  {
+    id: 48,
+    name: "Buchet Nupțial Colecție 11",
+    category: 'nunta',
+    image: "/images/nunta-altele-11.jpeg"
   }
 ];

@@ -6,6 +6,8 @@ import About from './components/Pages/About';
 import Catalog from './components/Pages/Catalog';
 import Orders from './components/Pages/Orders';
 import Contact from './components/Pages/Contact';
+import Blog from './components/Pages/Blog';
+import InstagramFloatingButton from './components/Layout/InstagramFloatingButton';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('home');
@@ -26,16 +28,19 @@ function App() {
         return <Orders />;
       case 'contact':
         return <Contact />;
+      case 'blog':
+        return <Blog onNavigate={setCurrentPage} />;
       default:
         return <Home onNavigate={setCurrentPage} />;
     }
   };
 
   return (
-    <div className="min-h-screen bg-stone-50">
+    <div className="min-h-screen bg-gradient-to-b from-sky-50/80 to-amber-50/30">
       <Header currentPage={currentPage} onNavigate={setCurrentPage} />
       {renderPage()}
       <Footer onNavigate={setCurrentPage} />
+      <InstagramFloatingButton />
     </div>
   );
 }

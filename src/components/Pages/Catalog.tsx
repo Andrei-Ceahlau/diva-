@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { usePageTitle } from '../../hooks/usePageTitle';
+import { useSeo } from '../../hooks/useSeo';
+import { PAGE_SEO } from '../../constants/seo';
 import { products } from '../../data/products';
 import { Product } from '../../types';
 
@@ -8,7 +9,7 @@ interface CatalogProps {
 }
 
 const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
-  usePageTitle('Catalog buchete și aranjamente florale Suceava');
+  useSeo(PAGE_SEO.catalog);
   
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [filteredProducts, setFilteredProducts] = useState<Product[]>(products);
@@ -20,7 +21,8 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
     { id: 'aniversare', name: 'Aniversări', count: products.filter(p => p.category === 'aniversare').length },
     { id: 'cutii de flori', name: 'Cutii cu flori', count: products.filter(p => p.category === 'cutii de flori').length },
     { id: 'buchete de zi', name: 'Buchete de zi', count: products.filter(p => p.category === 'buchete de zi').length },
-    { id: 'iarna', name: 'Iarnă', count: products.filter(p => p.category === 'iarna').length }
+    { id: 'iarna', name: 'Iarnă', count: products.filter(p => p.category === 'iarna').length },
+    { id: 'paste', name: 'Paște', count: products.filter(p => p.category === 'paste').length }
   ];
 
   const handleCategoryChange = (category: string) => {
@@ -39,17 +41,17 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-rose-50">
+    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-sky-50">
       {/* Hero Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h1 className="text-5xl font-bold text-stone-800 font-playfair mb-4">
-              Catalog <span className="text-rose-600">Buchete</span>
+              Catalog <span className="text-teal-600">Buchete</span>
             </h1>
             <p className="text-xl text-stone-600 max-w-2xl mx-auto">
-              Descoperă colecția noastră de aranjamente florale de primăvară și buchete festive, 
-              perfecte pentru Paște și orice ocazie specială din Suceava.
+              Descoperă colecția noastră de buchete și aranjamente florale de vară — nunți, botezuri,
+              aniversări și cadouri colorate, create în Suceava la Florăria Diva.
             </p>
           </div>
         </div>
@@ -65,8 +67,8 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                 onClick={() => handleCategoryChange(category.id)}
                 className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
                   selectedCategory === category.id
-                    ? 'bg-rose-600 text-white shadow-lg'
-                    : 'bg-stone-100 text-stone-700 hover:bg-rose-100 hover:text-rose-700'
+                    ? 'bg-teal-600 text-white shadow-lg'
+                    : 'bg-stone-100 text-stone-700 hover:bg-teal-100 hover:text-teal-700'
                 }`}
               >
                 {category.name} ({category.count})
@@ -89,8 +91,17 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                     className="w-full h-64 object-contain bg-white hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-4 right-4">
-                    <span className="bg-rose-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
-                      {product.category.charAt(0).toUpperCase() + product.category.slice(1)}
+                    <span className="bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                      {product.category === 'paste'
+                        ? 'Paște'
+                        : product.category === 'nunta'
+                          ? 'Nunți'
+                          : product.category === 'botez'
+                            ? 'Botez'
+                            : product.category === 'iarna'
+                              ? 'Iarnă'
+                              : product.category.charAt(0).toUpperCase() +
+                                product.category.slice(1)}
                     </span>
                   </div>
                 </div>
@@ -99,7 +110,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                   <div className="flex justify-center">
                     <button 
                       onClick={handleOrderClick}
-                      className="bg-rose-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-rose-700 transition-colors"
+                      className="bg-teal-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-teal-700 transition-colors"
                     >
                       Comandă
                     </button>
@@ -112,18 +123,18 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-rose-500 to-pink-400">
+      <section className="py-16 bg-gradient-to-r from-teal-500 to-amber-400">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold text-white font-playfair mb-4">
             Nu ai găsit ce căutai?
           </h2>
           <p className="text-white text-xl mb-8 max-w-2xl mx-auto">
-            Creăm aranjamente personalizate de Paște și primăvară pentru orice ocazie. 
-            Contactează-ne pentru o consultație gratuită!
+            Creăm aranjamente personalizate de vară pentru orice ocazie — nunți, petreceri și
+            cadouri. Contactează-ne pentru o consultație gratuită!
           </p>
           <button 
             onClick={() => onNavigate && onNavigate('contact')}
-            className="bg-white text-rose-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+            className="bg-white text-teal-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
           >
             Contactează-ne
           </button>

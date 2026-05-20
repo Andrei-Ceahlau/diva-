@@ -1,12 +1,6 @@
-import { useEffect } from 'react';
+import { useSeo } from './useSeo';
 
+/** @deprecated Prefer useSeo with title and description */
 export const usePageTitle = (title: string) => {
-  useEffect(() => {
-    const originalTitle = document.title;
-    document.title = `${title} - Florăria Diva Suceava`;
-    
-    return () => {
-      document.title = originalTitle;
-    };
-  }, [title]);
+  useSeo({ title });
 };
