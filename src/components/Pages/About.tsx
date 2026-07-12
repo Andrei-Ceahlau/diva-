@@ -4,7 +4,7 @@ import { useSeo } from '../../hooks/useSeo';
 import { PAGE_SEO } from '../../constants/seo';
 
 const About: React.FC = () => {
-  useSeo(PAGE_SEO.about);
+  useSeo({ ...PAGE_SEO.about, path: PAGE_SEO.about.path });
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-sky-50 to-amber-50/50">

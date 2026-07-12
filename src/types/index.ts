@@ -1,7 +1,7 @@
 export interface Product {
   id: number;
   name: string;
-  category: 'nunta' | 'botez' | 'aniversare' | 'corporate' | 'cutii de flori' | 'buchete de zi' | 'iarna' | 'paste';
+  category: 'nunta' | 'botez' | 'aniversare' | 'corporate' | 'cutii de flori' | 'buchete de zi' | 'iarna' | 'paste' | 'final de scoala';
   image: string;
 }
 export interface OrderItem {

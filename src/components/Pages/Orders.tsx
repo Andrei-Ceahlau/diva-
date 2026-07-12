@@ -3,7 +3,7 @@ import { useSeo } from '../../hooks/useSeo';
 import { PAGE_SEO } from '../../constants/seo';
 
 const Orders: React.FC = () => {
-  useSeo(PAGE_SEO.orders);
+  useSeo({ ...PAGE_SEO.orders, path: PAGE_SEO.orders.path });
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-stone-50 to-sky-50 flex flex-col items-center justify-center py-16">

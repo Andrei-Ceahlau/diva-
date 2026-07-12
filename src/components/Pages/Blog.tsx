@@ -32,11 +32,38 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
           title: activePost.title,
           description: activePost.excerpt,
           keywords: PAGE_SEO.blog.keywords,
-          image: `${SITE_URL}${activePost.image}`,
+          image: activePost.image,
           type: 'article',
+          path: `blog/${activePost.id}`,
         }
-      : PAGE_SEO.blog,
+      : { ...PAGE_SEO.blog, path: PAGE_SEO.blog.path },
   );
+
+  useEffect(() => {
+    const syncFromHash = () => {
+      const hash = window.location.hash.replace(/^#/, '');
+      if (hash.startsWith('blog/')) {
+        const id = hash.slice('blog/'.length);
+        const post = blogPosts.find((p) => p.id === id) ?? null;
+        setActivePost(post);
+      } else if (hash === 'blog') {
+        setActivePost(null);
+      }
+    };
+    syncFromHash();
+    window.addEventListener('hashchange', syncFromHash);
+    return () => window.removeEventListener('hashchange', syncFromHash);
+  }, []);
+
+  const openPost = (post: BlogPost) => {
+    setActivePost(post);
+    window.location.hash = `blog/${post.id}`;
+  };
+
+  const closePost = () => {
+    setActivePost(null);
+    window.location.hash = 'blog';
+  };
 
   useEffect(() => {
     const id = 'blog-article-jsonld';
@@ -53,6 +80,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
       description: activePost.excerpt,
       image: `${SITE_URL}${activePost.image}`,
       datePublished: activePost.date,
+      mainEntityOfPage: `${SITE_URL}/#blog/${activePost.id}`,
       inLanguage: 'ro',
       author: { '@type': 'Organization', name: 'Florăria Diva' },
       publisher: {
@@ -81,7 +109,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
             <article className="bg-white rounded-2xl shadow-lg overflow-hidden">
               <button
                 type="button"
-                onClick={() => setActivePost(null)}
+                onClick={closePost}
                 className="flex items-center gap-2 m-6 md:m-8 text-teal-600 font-medium hover:text-teal-700 transition-colors"
               >
                 <ArrowLeft className="w-5 h-5" />
@@ -141,8 +169,8 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
                   Blog <span className="text-teal-600">Florăria Diva</span>
                 </h1>
                 <p className="text-stone-600 text-lg max-w-2xl mx-auto leading-relaxed">
-                  Ghiduri despre flori, nunți și sezonul de vară — sfaturi practice de la echipa
-                  Florăriei Diva din Suceava, pentru buchete proaspete și evenimente reușite.
+                  Ghiduri despre buchete personalizate, nunți, vară și final de an școlar — sfaturi
+                  practice de la echipa Florăriei Diva din Suceava.
                 </p>
               </div>
               <div className="grid gap-6 lg:gap-8 grid-cols-1 sm:grid-cols-2 xl:grid-cols-2 max-w-5xl mx-auto w-full">
@@ -150,7 +178,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
                   <button
                     key={post.id}
                     type="button"
-                    onClick={() => setActivePost(post)}
+                    onClick={() => openPost(post)}
                     className="text-left bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow overflow-hidden flex flex-col h-full group border border-stone-100/80"
                   >
                     <div className="relative aspect-[4/3] w-full overflow-hidden shrink-0">

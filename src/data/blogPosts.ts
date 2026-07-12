@@ -2,6 +2,62 @@ import type { BlogPost } from '../types';
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'buchete-personalizate-stare-felul-omului',
+    title:
+      'Buchete personalizate în Suceava: după starea zilei și felul omului — cum alegi florile care te reprezintă',
+    excerpt:
+      'La Florăria Diva realizăm buchete de zi adaptate stării tale și personalității celui care le primește. Descoperă ideile noi din florărie: culori, texturi și combinații pentru cadouri care spun mai mult decât cuvintele.',
+    date: '2026-07-10',
+    readMinutes: 8,
+    image: '/images/buchete-personalizate-1.jpeg',
+    imageAlt:
+      'Buchet floral personalizat după starea zilei — aranjament realizat la Florăria Diva Suceava',
+    paragraphs: [
+      'Un buchet nu trebuie să fie doar frumos — poate reflecta cum te simți azi sau cine ești tu cu adevărat. La Florăria Diva din Suceava am îmbrățișat o idee simplă și caldă: putem realiza buchete în funcție de starea de zi și de felul omului. Fie că vrei să îți înveselești dimineața, fie că alegi un cadou pentru cineva romantic, energic sau elegant, florile potrivite transformă un gest obișnuit într-unul memorabil.',
+
+      '„Buchet după starea zilei” înseamnă să alegem culori și flori care se potrivesc momentului. O zi veselă cere tonuri luminoase — galben, coral, portocaliu pal, flori deschise și un aer lejer. Pentru o zi calmă sau reflexivă, mergem spre alb, crem, lavandă, verdeață fină și volume rotunde, fără agitație vizuală. Când vrei să transmiți energie sau entuziasm, accentuăm contrastul și textura — flori cu petale pline, accente îndrăznețe, ambalaj modern.',
+
+      '„După felul omului” e despre personalitate. Cineva clasic și rafinat se regăsește într-un buchet cu linii curate, trandafiri, lisianthus sau garoafe în nuanțe temperate. Un suflet boem preferă mixuri de grădină, flori de câmp, verdeață liberă și un aspect mai natural, mai puțin „perfect”. Pentru oameni jucăuși și colorați, combinăm specii vesele, culori vii și detalii surprinzătoare — fără să pierdem eleganța.',
+
+      'Pozele noi din florărie ilustrează exact această direcție: aranjamente proaspete, gândite să inspire, nu doar să impresioneze. În catalog, la secțiunea „Buchete de zi”, găsești modele precum „Buchet după Starea Zilei” și „Buchet după Felul Omului” — puncte de plecare pe care le adaptăm la tine. Nu e nevoie să știi denumiri botanice; ne spui cum vrei să se simtă buchetul și pentru cine e.',
+
+      'Cum funcționează comanda personalizată? Suni la 0742 848 493 sau ne vizitezi pe Strada Universității și ne descrii pe scurt: ocazia, persoana, culorile preferate, bugetul aproximativ. Îți propunem variante concrete, cu flori de sezon disponibile în ziua respectivă. Putem porni de la un model din catalog și îl ajustăm, sau creăm ceva complet nou — în aceeași zi, când stocul permite.',
+
+      'Pentru cadouri, personalizarea după felul omului e un avantaj uriaș: arată că ai gândit la destinatar, nu că ai ales primul buchet de pe raft. Un coleg energic, o prietenă discretă, un părinte care apreciază eleganța — fiecare merită o combinație diferită. Adaugă un mesaj scris și ambalajul potrivit, iar buchetul devine o poveste scurtă, spusă prin flori.',
+
+      'Dacă ești din Suceava sau împrejurimi, te invităm să vezi noile idei direct în florărie sau în catalogul online. Buchetele din această colecție sunt exemple reale, realizate recent — nu imagini de stoc. Ne bucurăm că tot mai mulți clienți caută ceva autentic, nu doar standard, și suntem aici să transformăm starea zilei și personalitatea omului în aranjamente florale care arată și se simt exact cum trebuie.',
+    ],
+  },
+  {
+    id: 'flori-final-an-scolar-premianti-profesori',
+    title:
+      'Flori de final de an școlar în Suceava: ce alegi pentru copiii premianți și ce buchet e potrivit pentru profesori',
+    excerpt:
+      'Sfârșitul de an aduce festivități, emoții și multe diplome. Ghid practic de la Florăria Diva: buchete potrivite pentru elevii premianți, aranjamente pentru absolvenți și flori elegante de mulțumire pentru cadrele didactice — cu sfaturi de dimensiune, culoare și comandă la timp.',
+    date: '2026-06-12',
+    readMinutes: 9,
+    image: '/images/final-scoala-1.jpeg',
+    imageAlt:
+      'Buchet floral pentru elev premiant — aranjament de final de an școlar la Florăria Diva Suceava',
+    paragraphs: [
+      'Sfârșitul de an școlar este un moment plin de bucurie: copiii urcă pe scenă cu diplome în mână, părinții filmează cu mândrie, iar profesorii primesc, de obicei, un gest simplu de mulțumire. Florile nu lipsesc nici de la festivitatea din sală, nici de acasă, când vrei să marchezi reușita unui elev sau absolvent. La Florăria Diva din Suceava pregătim în fiecare iunie aranjamente dedicate acestei ocazii — colorate, festive, dar potrivite vârstei copilului și contextului ceremoniei.',
+
+      'Pentru copiii premianți, buchetul ideal este mediu sau mic: ușor de ținut, nu prea voluminos pe scenă și suficient de colorat ca să se vadă frumos în fotografii. Combinațiile în alb cu accente galben, albastru sau roz pal sunt populare — transmit succes, prospețime și un aer „oficial”, fără să pară prea sofisticat pentru un copil de școală primară sau gimnazială. Dacă știi culorile școlii sau ale clasei, le putem integra discret în aranjament.',
+
+      'Pentru absolvenți — clasa a VIII-a sau a XII-a — poți merge spre un buchet puțin mai generos, cu trandafiri, lisianthus, hortensii sau garoafe în nuanțe pastel. Multe familii aleg și o cutie cu flori, ușor de transportat după festivitate. Important e ca aranjamentul să reziste câteva ore fără apă constantă, mai ales dacă ceremonia e lungă sau în aer liber; folosim tehnici și ambalaj care mențin aspectul proaspăt până acasă.',
+
+      'Profesorilor li se potrivesc aranjamente echilibrate, elegante, nu neapărat foarte mari. Un buchet mediu în tonuri calde — crem, piersică, mov discret sau alb cu verdeață — transmite respect și recunoștință fără exagerare. Dacă mai mulți părinți fac un cadou comun, putem crea un aranjament de masă sau un buchet mai consistent, cu un mesaj atașat. Pentru învățătoarea sau dirigintele clasei, personalizarea cu o panglică sau o etichetă cu numele copilului adaugă un plus de emoție.',
+
+      'Când alegi florile, ține cont de vârstă și de locul unde se desfășoară festivitatea. Pentru copii mici, evită aranjamentele cu spițe sau elemente care se pot rupe ușor; preferă buchete rotunde, compacte, cu flori rezistente. Pentru profesori, lisianthus, alstroemeria, trandafiri de calitate sau mixuri de sezon sunt opțiuni sigure. Dacă nu ești sigur, descrie-ne ocazia la telefon — îți propunem 2–3 variante în bugetul tău.',
+
+      'Comanda din timp contează: în perioada examenelor și a festivităților, cererea crește brusc în Suceava. Ideal e să ne suni cu 2–3 zile înainte, sau chiar o săptămână dacă ai nevoie de mai multe buchete identice pentru o clasă întreagă. Pentru comenzi urgente, verificăm stocul zilnic — la 0742 848 493 îți spunem ce putem livra sau pregăti pentru ridicare din florărie.',
+
+      'În catalogul nostru online găsești categoria „Final de școală · Premianți” — acolo vezi modele reale realizate recent, pe care le poți comanda ca atare sau adapta. Fiecare aranjament poate primi un mesaj scris, iar ambalajul îl alegem astfel încât buchetul să arate impecabil atât pe scenă, cât și în brațele copilului după ce coboară de la festivitate.',
+
+      'Pe scurt: copiii premianți merită buchete medii, colorate și ușor de purtat; absolvenții pot primi aranjamente puțin mai generoase; profesorilor li se potrivesc buchete elegante, echilibrate, eventual din partea mai multor familii. Comandă din timp, spune-ne vârsta copilului și contextul festivității — iar echipa Florăriei Diva din Suceava îți pregătește florile care însoțesc perfect un final de an reușit.',
+    ],
+  },
+  {
     id: 'flori-vara-suceava-ghid-complet',
     title:
       'Flori de vară în Suceava: ce alegi, cum le păstrezi la căldere și idei pentru nunți și evenimente în aer liber',

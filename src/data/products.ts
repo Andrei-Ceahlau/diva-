@@ -89,55 +89,55 @@ export const products: Product[] = [
     id: 7,
     name: "Buchet de Zi Elegant",
     category: 'buchete de zi',
-    image: "/images/alta alta poza.jpeg"
+    image: "/images/buchet-zi-elegant.jpeg"
   },
   {
     id: 8,
     name: "Buchet de Zi Fresh",
     category: 'buchete de zi',
-    image: "/images/alta poza .jpeg"
+    image: "/images/buchet-zi-fresh.jpeg"
   },
   {
     id: 9,
     name: "Buchet de Zi Colorat",
     category: 'buchete de zi',
-    image: "/images/alta poza de flori .jpeg"
+    image: "/images/buchet-zi-colorat.jpeg"
   },
   {
     id: 10,
     name: "Buchet de Zi Special",
     category: 'buchete de zi',
-    image: "/images/asta este de zi .jpeg"
+    image: "/images/buchet-zi-special.jpeg"
   },
   {
     id: 11,
     name: "Buchet de Zi Lux",
     category: 'buchete de zi',
-    image: "/images/deja este enrvant.jpeg"
+    image: "/images/buchet-zi-lux.jpeg"
   },
   {
     id: 12,
     name: "Buchet de Zi Premium",
     category: 'buchete de zi',
-    image: "/images/offf.jpeg"
+    image: "/images/buchet-zi-premium.jpeg"
   },
   {
     id: 13,
     name: "Buchet de Zi Delicat",
     category: 'buchete de zi',
-    image: "/images/WhatsApp Image 2025-08-19 at 15.09.21.jpeg"
+    image: "/images/buchet-zi-delicat.jpeg"
   },
   {
     id: 14,
     name: "Buchet de Zi Romantic",
     category: 'buchete de zi',
-    image: "/images/WhatsApp Image 2025-08-19 at 15.09.23.jpeg"
+    image: "/images/buchet-zi-romantic.jpeg"
   },
   {
     id: 15,
     name: "Buchet de Zi Clasic",
     category: 'buchete de zi',
-    image: "/images/WhatsApp Image 2025-08-19 at 15.09.24.jpeg"
+    image: "/images/buchet-zi-clasic.jpeg"
   },
   {
     id: 24,
@@ -288,5 +288,149 @@ export const products: Product[] = [
     name: "Buchet Nupțial Colecție 11",
     category: 'nunta',
     image: "/images/nunta-altele-11.jpeg"
+  },
+  {
+    id: 49,
+    name: "Buchet Mireasă Colecția 1",
+    category: 'nunta',
+    image: "/images/buchet-mireasa-1.jpeg"
+  },
+  {
+    id: 50,
+    name: "Buchet Mireasă Colecția 2",
+    category: 'nunta',
+    image: "/images/buchet-mireasa-2.jpeg"
+  },
+  {
+    id: 51,
+    name: "Buchet Mireasă Colecția 3",
+    category: 'nunta',
+    image: "/images/buchet-mireasa-3.jpeg"
+  },
+  {
+    id: 52,
+    name: "Buchet de Zi · Naștere & Logodnă 1",
+    category: 'buchete de zi',
+    image: "/images/buchet-zi-logodna-1.jpeg"
+  },
+  {
+    id: 53,
+    name: "Buchet de Zi · Naștere & Logodnă 2",
+    category: 'buchete de zi',
+    image: "/images/buchet-zi-logodna-2.jpeg"
+  },
+  {
+    id: 54,
+    name: "Buchet de Zi · Naștere & Logodnă 3",
+    category: 'buchete de zi',
+    image: "/images/buchet-zi-logodna-3.jpeg"
+  },
+  {
+    id: 55,
+    name: "Buchet de Zi · Naștere & Logodnă 4",
+    category: 'buchete de zi',
+    image: "/images/buchet-zi-logodna-4.jpeg"
+  },
+  {
+    id: 56,
+    name: "Buchet de Zi · Naștere & Logodnă 5",
+    category: 'buchete de zi',
+    image: "/images/buchet-zi-logodna-5.jpeg"
+  },
+  {
+    id: 57,
+    name: "Lumânări Cununie Model 1",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-1.jpeg"
+  },
+  {
+    id: 58,
+    name: "Lumânări Cununie Model 2",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-2.jpeg"
+  },
+  {
+    id: 59,
+    name: "Lumânări Cununie Model 3",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-3.jpeg"
+  },
+  {
+    id: 60,
+    name: "Lumânări Cununie Model 4",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-4.jpeg"
+  },
+  {
+    id: 61,
+    name: "Lumânări Cununie Model 5",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-5.jpeg"
+  },
+  {
+    id: 62,
+    name: "Lumânări Cununie Model 6",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-6.jpeg"
+  },
+  {
+    id: 63,
+    name: "Lumânări Cununie Model 7",
+    category: 'nunta',
+    image: "/images/lumanari-cununie-7.jpeg"
+  },
+  {
+    id: 64,
+    name: "Buchet Premianți — Alb & Auriu",
+    category: 'final de scoala',
+    image: "/images/final-scoala-1.jpeg"
+  },
+  {
+    id: 65,
+    name: "Aranjament Final de Școală — Clasic",
+    category: 'final de scoala',
+    image: "/images/final-scoala-2.jpeg"
+  },
+  {
+    id: 66,
+    name: "Buchet pentru Elevul Premiant",
+    category: 'final de scoala',
+    image: "/images/final-scoala-3.jpeg"
+  },
+  {
+    id: 67,
+    name: "Aranjament Festiv — Absolvire",
+    category: 'final de scoala',
+    image: "/images/final-scoala-4.jpeg"
+  },
+  {
+    id: 68,
+    name: "Buchet Premianți — Elegant",
+    category: 'final de scoala',
+    image: "/images/final-scoala-5.jpeg"
+  },
+  {
+    id: 69,
+    name: "Aranjament Școală — Delicat",
+    category: 'final de scoala',
+    image: "/images/final-scoala-6.jpeg"
+  },
+  {
+    id: 70,
+    name: "Buchet Final de An — Special",
+    category: 'final de scoala',
+    image: "/images/final-scoala-7.jpeg"
+  },
+  {
+    id: 71,
+    name: "Buchet după Starea Zilei",
+    category: 'buchete de zi',
+    image: "/images/buchete-personalizate-1.jpeg"
+  },
+  {
+    id: 72,
+    name: "Buchet după Felul Omului",
+    category: 'buchete de zi',
+    image: "/images/buchete-personalizate-2.jpeg"
   }
 ];

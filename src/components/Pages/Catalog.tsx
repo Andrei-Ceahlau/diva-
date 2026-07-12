@@ -8,9 +8,31 @@ interface CatalogProps {
   onNavigate?: (page: string) => void;
 }
 
+const categoryLabels: Record<string, string> = {
+  paste: 'Paște',
+  nunta: 'Nunți',
+  botez: 'Botez',
+  iarna: 'Iarnă',
+  'final de scoala': 'Final de școală',
+};
+
+const categoryDescriptions: Record<string, string> = {
+  'buchete de zi':
+    'Putem realiza buchete în funcție de starea ta de zi — veselă, romantică, calmă sau energică — și după felul omului: elegant, boem, clasic sau plin de culoare. Inspiră-te din modelele noastre și spune-ne la comandă ce simți; creăm aranjamente unice, proaspete, în Suceava.',
+  'final de scoala':
+    'Buchete și aranjamente festive pentru elevii premianți și absolvenți — combinații elegante în alb, auriu și culori vii, perfecte pentru festivitățile de sfârșit de an școlar. Personalizăm mesajul și dimensiunea după vârsta copilului și ocazia din Suceava.',
+};
+
+function getCategoryLabel(category: Product['category']): string {
+  return (
+    categoryLabels[category] ??
+    category.charAt(0).toUpperCase() + category.slice(1)
+  );
+}
+
 const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
-  useSeo(PAGE_SEO.catalog);
-  
+  useSeo({ ...PAGE_SEO.catalog, path: PAGE_SEO.catalog.path });
+
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [filteredProducts, setFilteredProducts] = useState<Product[]>(products);
 
@@ -19,10 +41,15 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
     { id: 'nunta', name: 'Nunți', count: products.filter(p => p.category === 'nunta').length },
     { id: 'botez', name: 'Botezuri', count: products.filter(p => p.category === 'botez').length },
     { id: 'aniversare', name: 'Aniversări', count: products.filter(p => p.category === 'aniversare').length },
+    {
+      id: 'final de scoala',
+      name: 'Final de școală · Premianți',
+      count: products.filter(p => p.category === 'final de scoala').length,
+    },
     { id: 'cutii de flori', name: 'Cutii cu flori', count: products.filter(p => p.category === 'cutii de flori').length },
     { id: 'buchete de zi', name: 'Buchete de zi', count: products.filter(p => p.category === 'buchete de zi').length },
     { id: 'iarna', name: 'Iarnă', count: products.filter(p => p.category === 'iarna').length },
-    { id: 'paste', name: 'Paște', count: products.filter(p => p.category === 'paste').length }
+    { id: 'paste', name: 'Paște', count: products.filter(p => p.category === 'paste').length },
   ];
 
   const handleCategoryChange = (category: string) => {
@@ -75,6 +102,11 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
               </button>
             ))}
           </div>
+          {selectedCategory !== 'all' && categoryDescriptions[selectedCategory] && (
+            <p className="mt-8 max-w-3xl mx-auto text-center text-stone-600 text-lg leading-relaxed px-4">
+              {categoryDescriptions[selectedCategory]}
+            </p>
+          )}
         </div>
       </section>
 
@@ -92,16 +124,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                   />
                   <div className="absolute top-4 right-4">
                     <span className="bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
-                      {product.category === 'paste'
-                        ? 'Paște'
-                        : product.category === 'nunta'
-                          ? 'Nunți'
-                          : product.category === 'botez'
-                            ? 'Botez'
-                            : product.category === 'iarna'
-                              ? 'Iarnă'
-                              : product.category.charAt(0).toUpperCase() +
-                                product.category.slice(1)}
+                      {getCategoryLabel(product.category)}
                     </span>
                   </div>
                 </div>

@@ -7,4 +7,11 @@ export default defineConfig({
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
+  server: {
+    watch: {
+      // Desktop/iCloud poate provoca ETIMEDOUT la citirea fișierelor
+      usePolling: true,
+      interval: 1000,
+    },
+  },
 });

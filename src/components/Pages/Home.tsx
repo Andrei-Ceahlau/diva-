@@ -8,7 +8,7 @@ interface HomeProps {
 }
 
 const Home: React.FC<HomeProps> = ({ onNavigate }) => {
-  useSeo(PAGE_SEO.home);
+  useSeo({ ...PAGE_SEO.home, path: PAGE_SEO.home.path });
 
   const features = [
     {
@@ -21,7 +21,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
       icon: <Heart className="w-8 h-8 text-teal-600" />,
       title: 'Aranjamente Personalizate',
       description:
-        'Buchete unice pentru nunți, botezuri și cadouri — adaptate sezonului cald',
+        'Buchete după starea zilei și felul omului — unice, create special pentru tine',
     },
     {
       icon: <Award className="w-8 h-8 text-teal-600" />,
@@ -43,8 +43,8 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-white font-medium text-center text-sm sm:text-base">
             <Sun className="w-5 h-5 shrink-0 text-amber-100" aria-hidden />
             <span>
-              Vară plină de culoare la Florăria Diva — buchete proaspete, nunți în aer liber și
-              comenzi rapide în Suceava!
+              Putem realiza buchete după starea zilei și felul omului — idei noi, flori proaspete
+              la Florăria Diva Suceava!
             </span>
             <Flower2 className="w-5 h-5 shrink-0 text-amber-100 hidden sm:block" aria-hidden />
           </div>
@@ -91,6 +91,63 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
                 decoding="async"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Personalizare — buchete după stare și personalitate */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <h2 className="text-4xl font-bold text-stone-800 font-playfair mb-4">
+              Buchete după <span className="text-teal-600">starea zilei</span> și{' '}
+              <span className="text-teal-600">felul omului</span>
+            </h2>
+            <p className="text-stone-600 text-lg leading-relaxed">
+              Putem realiza buchete în funcție de cum te simți azi — de zi, vesel, calm sau
+              romantic — și după personalitatea celui care le primește: elegant, boem, clasic sau
+              plin de culoare. Inspiră-te din noile idei de la Florăria Diva și spune-ne la comandă
+              ce vrei să transmită aranjamentul tău.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {[
+              {
+                src: '/images/buchete-personalizate-1.jpeg',
+                title: 'Buchet după starea zilei',
+                alt: 'Buchet floral personalizat după starea zilei — Florăria Diva Suceava',
+              },
+              {
+                src: '/images/buchete-personalizate-2.jpeg',
+                title: 'Buchet după felul omului',
+                alt: 'Buchet floral personalizat după personalitate — Florăria Diva Suceava',
+              },
+            ].map((item) => (
+              <div
+                key={item.src}
+                className="rounded-2xl overflow-hidden shadow-lg ring-1 ring-teal-100/80 bg-white"
+              >
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  className="w-full h-72 object-cover"
+                  loading="lazy"
+                />
+                <div className="p-5 text-center">
+                  <h3 className="text-lg font-semibold text-stone-800 font-playfair">
+                    {item.title}
+                  </h3>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <button
+              className="bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-teal-700 transition-colors"
+              onClick={() => onNavigate && onNavigate('catalog')}
+            >
+              Vezi în catalog
+            </button>
           </div>
         </div>
       </section>

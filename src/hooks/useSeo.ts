@@ -5,6 +5,7 @@ import {
   DEFAULT_OG_IMAGE,
   SITE_NAME,
   SITE_URL,
+  pageUrl,
 } from '../constants/seo';
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
@@ -29,12 +30,19 @@ function upsertCanonical(href: string) {
   link.href = href;
 }
 
+function resolveImage(image: string): string {
+  if (image.startsWith('http')) return image;
+  return `${SITE_URL}${image.startsWith('/') ? image : `/${image}`}`;
+}
+
 export interface SeoOptions {
   title: string;
   description?: string;
   keywords?: string;
   image?: string;
   type?: 'website' | 'article';
+  /** Cale hash: catalog, blog, blog/slug-articol */
+  path?: string;
 }
 
 export function useSeo({
@@ -43,24 +51,27 @@ export function useSeo({
   keywords = DEFAULT_KEYWORDS,
   image = DEFAULT_OG_IMAGE,
   type = 'website',
+  path = '',
 }: SeoOptions) {
   useEffect(() => {
     const fullTitle = `${title} | ${SITE_NAME}`;
-    const ogImage = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+    const ogImage = resolveImage(image);
+    const canonical = pageUrl(path);
 
     document.title = fullTitle;
     upsertMeta('name', 'description', description);
     upsertMeta('name', 'keywords', keywords);
     upsertMeta('property', 'og:title', fullTitle);
     upsertMeta('property', 'og:description', description);
-    upsertMeta('property', 'og:url', SITE_URL);
+    upsertMeta('property', 'og:url', canonical);
     upsertMeta('property', 'og:type', type);
     upsertMeta('property', 'og:image', ogImage);
     upsertMeta('property', 'og:locale', 'ro_RO');
+    upsertMeta('property', 'og:site_name', SITE_NAME);
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:title', fullTitle);
     upsertMeta('name', 'twitter:description', description);
     upsertMeta('name', 'twitter:image', ogImage);
-    upsertCanonical(SITE_URL);
-  }, [title, description, keywords, image, type]);
+    upsertCanonical(canonical);
+  }, [title, description, keywords, image, type, path]);
 }
