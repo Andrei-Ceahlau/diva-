@@ -20,6 +20,10 @@ function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   el.content = content;
 }
 
+function removeMeta(attr: 'name' | 'property', key: string) {
+  document.querySelector(`meta[${attr}="${key}"]`)?.remove();
+}
+
 function upsertCanonical(href: string) {
   let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
   if (!link) {
@@ -41,8 +45,9 @@ export interface SeoOptions {
   keywords?: string;
   image?: string;
   type?: 'website' | 'article';
-  /** Cale hash: catalog, blog, blog/slug-articol */
   path?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
 }
 
 export function useSeo({
@@ -52,6 +57,8 @@ export function useSeo({
   image = DEFAULT_OG_IMAGE,
   type = 'website',
   path = '',
+  publishedTime,
+  modifiedTime,
 }: SeoOptions) {
   useEffect(() => {
     const fullTitle = `${title} | ${SITE_NAME}`;
@@ -73,5 +80,21 @@ export function useSeo({
     upsertMeta('name', 'twitter:description', description);
     upsertMeta('name', 'twitter:image', ogImage);
     upsertCanonical(canonical);
-  }, [title, description, keywords, image, type, path]);
+
+    if (type === 'article' && publishedTime) {
+      upsertMeta('property', 'article:published_time', publishedTime);
+      upsertMeta(
+        'property',
+        'article:modified_time',
+        modifiedTime ?? publishedTime,
+      );
+      upsertMeta('property', 'article:author', SITE_NAME);
+      upsertMeta('property', 'article:section', 'Ghiduri florale');
+    } else {
+      removeMeta('property', 'article:published_time');
+      removeMeta('property', 'article:modified_time');
+      removeMeta('property', 'article:author');
+      removeMeta('property', 'article:section');
+    }
+  }, [title, description, keywords, image, type, path, publishedTime, modifiedTime]);
 }

@@ -35,6 +35,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
           image: activePost.image,
           type: 'article',
           path: `blog/${activePost.id}`,
+          publishedTime: activePost.date,
         }
       : { ...PAGE_SEO.blog, path: PAGE_SEO.blog.path },
   );
@@ -169,8 +170,8 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
                   Blog <span className="text-teal-600">Florăria Diva</span>
                 </h1>
                 <p className="text-stone-600 text-lg max-w-2xl mx-auto leading-relaxed">
-                  Ghiduri despre buchete personalizate, nunți, vară și final de an școlar — sfaturi
-                  practice de la echipa Florăriei Diva din Suceava.
+                  Ghiduri despre culorile florilor, buchete personalizate, nunți, premianți și
+                  cadouri — sfaturi practice de la Florăria Diva din Suceava.
                 </p>
               </div>
               <div className="grid gap-6 lg:gap-8 grid-cols-1 sm:grid-cols-2 xl:grid-cols-2 max-w-5xl mx-auto w-full">

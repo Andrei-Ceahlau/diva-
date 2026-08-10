@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
 
-# Resurse statice indexabile
 Allow: /images/
+Allow: /sitemap.xml
 
 Sitemap: https://florariadiva.ro/sitemap.xml
+
+Host: florariadiva.ro

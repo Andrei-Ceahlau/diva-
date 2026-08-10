@@ -2,6 +2,39 @@ import type { BlogPost } from '../types';
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'semnificatia-culorilor-florilor-ghid-cadou',
+    title:
+      'Semnificația culorilor florilor: ce spune fiecare nuanță când oferi un buchet cadou',
+    excerpt:
+      'Roșu, alb, roz, galben sau mov — fiecare culoare transmite un mesaj diferit. Ghid practic de la Florăria Diva din Suceava: cum alegi nuanțele potrivite pentru iubită, prietenă, mamă, colegă sau profesor, fără să greșești ocazia.',
+    date: '2026-08-10',
+    readMinutes: 10,
+    image: '/images/buchet-zi-colorat.jpeg',
+    imageAlt:
+      'Buchet colorat cu semnificație florală — aranjament cadou Florăria Diva Suceava',
+    paragraphs: [
+      'Un buchet nu e doar frumos — e un mesaj scris în culori. Când alegi florile potrivite, spui ceva despre ce simți: dragoste, recunoștință, bucurie sau admirație. La Florăria Diva din Suceava, clienții ne întreabă des des „ce culoare e potrivită?” — iar răspunsul depinde de relație, ocazie și personalitatea celui care primește. Acest ghid te ajută să înțelegi semnificația principală a culorilor florilor, ca să nu mai stai nesigur în fața catalogului.',
+
+      'Roșul este culoarea pasiunii și a iubirii declarate. Trandafirii roșii rămân clasicul absolut pentru parteneră sau partener, aniversări de cuplu și gesturi romantice clare. Dacă vrei ceva mai cald, dar mai puțin intens, coraliul și roșul zmeură sunt excelente alternative — la fel de expresive, dar mai jucăușe. Evită roșul intens la colegi sau profesori; acolo funcționează mai bine tonuri temperate.',
+
+      'Albul transmite puritate, respect și eleganță. E alegerea sigură pentru nunți, botezuri, premianți și cadouri către persoane cărora vrei să le arăți apreciere fără mesaj romantic. Un buchet alb cu verdeață fină arată proaspăt, curat și atemporal — potrivit atât pentru o profesoară, cât și pentru o aniversare formală. Combinațiile alb + auriu sunt foarte căutate la final de an școlar.',
+
+      'Rozul și rozul pudrat exprimă tandrețe, gratitudine și afecțiune blândă. Sunt ideale pentru mame, surori, fiice, prietene apropiate sau colege — mesaj cald, fără intensitate romantică. Roz pal cu lisianthus, trandafiri deschiși sau hortensii creează un aer feminin, delicat, perfect pentru „mulțumesc” sau „mă gândesc la tine”.',
+
+      'Galbenul și tonurile solare simbolizează bucuria, prietenia și energia pozitivă. Dacă vrei să veselești pe cineva sau să marchezi o reușită, galbenul e o alegere inspirată. Craspedia, gerbera, mini-soarele sau accente galbene într-un buchet mixt aduc optimism — excelente pentru colegi, absolvenți sau cadouri de „bravo!”.',
+
+      'Movul și violetul sugerează admirație, respect și farmec. Sunt potrivite când vrei să spui „te apreciez” sau „ești specială” fără a declara iubire directă. Funcționează bine pentru cadouri către profesoare, mentori sau persoane pe care le prețuiești. Combinate cu alb, devin rafinate; cu roz, mai blânde.',
+
+      'Verdele — prin verdeață, eucalipt, ruscus — aduce echilibru și prospețime oricărui aranjament. Nu e o „culoare mesaj” în sine, dar face buchetul respirabil vizual și îl menține elegant. La Florăria Diva folosim verdeața ca liant între nuanțe: un buchet prea uniform capătă profunzime când adaugi textură și frunze bine alese.',
+
+      'Cum combini culorile pentru cadou? Gândește în trei pași: relația (romantică, familială, profesională), ocazia (aniversare, mulțumire, festivitate) și personalitatea destinatarului (clasic, colorat, discret). Apoi alege o culoare dominantă și una de accent. De exemplu: alb + galben pentru premianți, roz + crem pentru mame, roșu + verde pentru iubită, mov + alb pentru profesoară.',
+
+      'Dacă tot nu ești sigur, buchetele personalizate sunt soluția. Ne spui pentru cine e, ce vrei să transmiți și bugetul — iar noi propunem combinații din flori de sezon disponibile în Suceava. Poți porni de la modelele din catalog (buchete de zi, final de școală, nunți) și le adaptăm. Sună la 0742 848 493 sau vizitează-ne pe Strada Universității.',
+
+      'Pe scurt: roșu pentru iubire, alb pentru eleganță, roz pentru tandrețe, galben pentru bucurie, mov pentru admirație. Alege culoarea care se potrivește mesajului tău, nu doar trendului — iar buchetul va vorbi în locul tău. La Florăria Diva transformăm aceste nuanțe în aranjamente reale, proaspete, gata să ajungă la oamenii dragi din Suceava.',
+    ],
+  },
+  {
     id: 'buchete-personalizate-stare-felul-omului',
     title:
       'Buchete personalizate în Suceava: după starea zilei și felul omului — cum alegi florile care te reprezintă',
