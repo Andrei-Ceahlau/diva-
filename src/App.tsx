@@ -22,6 +22,7 @@ const VALID_PAGES: SitePageId[] = [
 function pageFromHash(): SitePageId {
   const hash = window.location.hash.replace(/^#/, '');
   if (hash.startsWith('blog')) return 'blog';
+  if (hash.startsWith('catalog')) return 'catalog';
   return VALID_PAGES.includes(hash as SitePageId) ? (hash as SitePageId) : 'home';
 }
 
@@ -29,6 +30,11 @@ function App() {
   const [currentPage, setCurrentPage] = useState<SitePageId>(pageFromHash);
 
   const navigate = useCallback((page: string) => {
+    if (page.startsWith('blog/') || page.startsWith('catalog/')) {
+      setCurrentPage(page.startsWith('blog') ? 'blog' : 'catalog');
+      window.location.hash = page;
+      return;
+    }
     const next = VALID_PAGES.includes(page as SitePageId) ? (page as SitePageId) : 'home';
     setCurrentPage(next);
     if (next === 'home') {
@@ -68,7 +74,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-sky-50/80 to-amber-50/30">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50/90 via-white to-yellow-50/50">
       <Header currentPage={currentPage} onNavigate={navigate} />
       {renderPage()}
       <Footer onNavigate={navigate} />

@@ -1,7 +1,7 @@
 export interface Product {
   id: number;
   name: string;
-  category: 'nunta' | 'botez' | 'aniversare' | 'corporate' | 'cutii de flori' | 'buchete de zi' | 'iarna' | 'paste' | 'final de scoala';
+  category: 'nunta' | 'botez' | 'aniversare' | 'corporate' | 'cutii de flori' | 'buchete de zi' | 'iarna' | 'paste' | 'final de scoala' | 'back to school';
   image: string;
 }
 export interface OrderItem {
@@ -30,4 +30,5 @@ export interface BlogPost {
   image: string;
   imageAlt: string;
   paragraphs: string[];
+  extraImages?: { src: string; alt: string; caption?: string }[];
 }

@@ -5,10 +5,10 @@ export const SITE_NAME = 'Florăria Diva Suceava';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/buchet-zi-colorat.jpeg`;
 
 export const DEFAULT_DESCRIPTION =
-  'Florăria Diva Suceava — buchete personalizate, semnificația culorilor, nunți, premianți și cadouri florale. Comenzi la 0742 848 493, Strada Universității.';
+  'Florăria Diva Suceava — Back to School, buchete personalizate, nunți, premianți și cadouri florale. Comenzi la 0742 848 493, Strada Universității.';
 
 export const DEFAULT_KEYWORDS =
-  'florărie Suceava, buchete flori, semnificatia culorilor florilor, buchete personalizate, buchete nuntă, buchet mireasă, final de scoala premianti, buchete de zi, cadouri flori Suceava, Florăria Diva, aranjamente florale';
+  'florărie Suceava, back to school, flori prima zi de scoala, cadou profesor, buchete flori, semnificatia culorilor florilor, buchete personalizate, buchete nuntă, buchet mireasă, final de scoala premianti, buchete de zi, cadouri flori Suceava, Florăria Diva, aranjamente florale';
 
 export type SitePageId =
   | 'home'
@@ -31,9 +31,9 @@ export const PAGE_SEO: Record<SitePageId, PageSeo> = {
   home: {
     title: 'Florărie Suceava — buchete florale pentru orice ocazie',
     description:
-      'Florăria Diva din Suceava: buchete personalizate, nunți, premianți, botezuri și cadouri cu flori proaspete. Alegem culorile potrivite mesajului tău — Strada Universității, 0742 848 493.',
+      'Florăria Diva din Suceava: colecție Back to School, buchete personalizate, nunți, premianți și cadouri cu flori proaspete. Strada Universității, 0742 848 493.',
     keywords:
-      'florărie Suceava, buchete flori, cadouri flori, buchete personalizate, semnificatia culorilor florilor, Florăria Diva',
+      'florărie Suceava, back to school, flori prima zi de scoala, cadou profesor, buchete flori, buchete personalizate, Florăria Diva',
     path: '',
     priority: 1.0,
     changefreq: 'weekly',
@@ -47,11 +47,11 @@ export const PAGE_SEO: Record<SitePageId, PageSeo> = {
     changefreq: 'monthly',
   },
   catalog: {
-    title: 'Catalog flori — nunți, premianți, buchete de zi și cadouri',
+    title: 'Catalog flori — Back to School, nunți, premianți și cadouri',
     description:
-      'Catalog Florăria Diva: buchete de mireasă, lumânări cununie, final de școală · premianți, buchete personalizate și cutii cu flori. Comandă în Suceava — 0742 848 493.',
+      'Catalog Florăria Diva: Back to School · prima zi, buchete de mireasă, final de școală · premianți, buchete personalizate și cutii cu flori. Comandă în Suceava — 0742 848 493.',
     keywords:
-      'catalog flori Suceava, buchete nuntă, buchet mireasă, final de scoala premianti, buchete personalizate, buchete de zi, lumânări cununie',
+      'catalog flori Suceava, back to school, flori prima zi de scoala, cadou profesor, buchete nuntă, buchet mireasă, final de scoala premianti, buchete personalizate',
     path: 'catalog',
     priority: 0.9,
     changefreq: 'weekly',
@@ -73,11 +73,11 @@ export const PAGE_SEO: Record<SitePageId, PageSeo> = {
     changefreq: 'monthly',
   },
   blog: {
-    title: 'Blog floral — ghiduri culori, nunți, premianți și cadouri',
+    title: 'Blog floral — Back to School, culori, nunți și cadouri',
     description:
-      'Articole Florăria Diva: semnificația culorilor florilor, buchete personalizate, flori pentru premianți și profesori, nunți și sfaturi de cadou în Suceava.',
+      'Articole Florăria Diva: flori Back to School pentru prima zi și profesori, semnificația culorilor, buchete personalizate, premianți și nunți în Suceava.',
     keywords:
-      'blog florărie Suceava, semnificatia culorilor florilor, buchete personalizate, flori cadou, buchet mireasă, final de an scolar',
+      'blog florărie Suceava, back to school, flori prima zi de scoala, cadou profesor, semnificatia culorilor florilor, buchete personalizate, final de an scolar',
     path: 'blog',
     priority: 0.8,
     changefreq: 'weekly',
@@ -92,7 +92,7 @@ export function blogPostUrl(postId: string): string {
   return `${SITE_URL}/#blog/${postId}`;
 }
 
-export const SITEMAP_LASTMOD = '2026-08-10';
+export const SITEMAP_LASTMOD = '2026-09-06';
 
 export const SITEMAP_ENTRIES: Array<{
   loc: string;

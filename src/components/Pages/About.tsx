@@ -7,13 +7,13 @@ const About: React.FC = () => {
   useSeo({ ...PAGE_SEO.about, path: PAGE_SEO.about.path });
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-sky-50 to-amber-50/50">
+    <main className="min-h-screen bg-gradient-to-br from-blue-50 to-yellow-50/60">
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <h1 className="text-5xl font-bold text-stone-800 font-playfair leading-tight">
-                Povestea <span className="text-teal-600">Florăriei Diva</span>
+                Povestea <span className="text-red-600">Florăriei Diva</span>
               </h1>
               <p className="text-xl text-stone-600 leading-relaxed">
                 Din 2009, în inima orașului Suceava, creăm aranjamente florale care înfrumusețează
@@ -47,7 +47,7 @@ const About: React.FC = () => {
                   cald, aducem flori proaspete, rezistente la căldere, pentru nunți în aer liber,
                   petreceri și cadouri de vară.
                 </p>
-                <div className="flex items-center space-x-2 text-teal-600">
+                <div className="flex items-center space-x-2 text-blue-800">
                   <MapPin className="w-5 h-5" />
                   <span className="font-semibold">
                     Florǎria Diva, Strada Universității, Suceava 720225
@@ -66,7 +66,7 @@ const About: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-16 bg-gradient-to-r from-sky-50 to-amber-50/70">
+      <section className="py-16 bg-gradient-to-r from-blue-50 to-yellow-50/80">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-stone-800 font-playfair mb-4">Valorile Noastre</h2>
@@ -76,9 +76,9 @@ const About: React.FC = () => {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <Award className="w-12 h-12 text-teal-600" />
+                <Award className="w-12 h-12 text-blue-800" />
               </div>
               <h3 className="text-xl font-semibold text-stone-800 mb-4">Calitate Superioară</h3>
               <p className="text-stone-600">
@@ -86,18 +86,18 @@ const About: React.FC = () => {
                 și evenimentului tău.
               </p>
             </div>
-            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <Heart className="w-12 h-12 text-teal-600" />
+                <Heart className="w-12 h-12 text-red-600" />
               </div>
               <h3 className="text-xl font-semibold text-stone-800 mb-4">Pasiune și Dedicație</h3>
               <p className="text-stone-600">
                 Fiecare buchet este creat cu dragoste, reflectând energia și culoarea verii.
               </p>
             </div>
-            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <Users className="w-12 h-12 text-teal-600" />
+                <Users className="w-12 h-12 text-blue-800" />
               </div>
               <h3 className="text-xl font-semibold text-stone-800 mb-4">Servicii Personalizate</h3>
               <p className="text-stone-600">

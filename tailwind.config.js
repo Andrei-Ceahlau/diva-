@@ -5,10 +5,10 @@ export default {
     extend: {
       colors: {
         diva: {
-          teal: '#0d9488',
-          sky: '#38bdf8',
-          sun: '#f59e0b',
-          sand: '#fef3c7',
+          ink: '#1e3a8a',
+          apple: '#dc2626',
+          pencil: '#facc15',
+          paper: '#fffbeb',
         },
       },
     },

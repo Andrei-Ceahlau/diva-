@@ -7,7 +7,7 @@ const Contact: React.FC = () => {
   useSeo({ ...PAGE_SEO.contact, path: PAGE_SEO.contact.path });
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-sky-50">
+    <main className="min-h-screen bg-gradient-to-br from-blue-50 to-yellow-50">
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center">
@@ -25,10 +25,10 @@ const Contact: React.FC = () => {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <div className="bg-teal-100 p-4 rounded-full">
-                  <MapPin className="w-8 h-8 text-teal-600" />
+                <div className="bg-yellow-100 p-4 rounded-full">
+                  <MapPin className="w-8 h-8 text-blue-800" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Adresa</h3>
@@ -41,26 +41,26 @@ const Contact: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <div className="bg-teal-100 p-4 rounded-full">
-                  <Phone className="w-8 h-8 text-teal-600" />
+                <div className="bg-yellow-100 p-4 rounded-full">
+                  <Phone className="w-8 h-8 text-blue-800" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Telefon</h3>
               <a
                 href="tel:0742848493"
-                className="text-teal-600 text-2xl font-bold hover:text-teal-700 transition-colors"
+                className="text-blue-800 text-2xl font-bold hover:text-red-600 transition-colors"
               >
                 0742 848 493
               </a>
               <p className="text-stone-600 mt-2">Comenzi de vară și consultanță florală</p>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-teal-50">
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow border border-blue-100">
               <div className="flex justify-center mb-4">
-                <div className="bg-teal-100 p-4 rounded-full">
-                  <Clock className="w-8 h-8 text-teal-600" />
+                <div className="bg-yellow-100 p-4 rounded-full">
+                  <Clock className="w-8 h-8 text-blue-800" />
                 </div>
               </div>
               <h3 className="text-xl font-bold text-stone-800 mb-4">Program</h3>
@@ -97,7 +97,7 @@ const Contact: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-gradient-to-r from-teal-500 to-amber-400">
+      <section className="py-20 bg-gradient-to-r from-blue-900 via-red-600 to-yellow-400">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold text-white font-playfair mb-6">Vino să ne cunoști!</h2>
           <p className="text-white text-xl mb-8 max-w-3xl mx-auto">
@@ -106,7 +106,7 @@ const Contact: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <a href="tel:0742848493">
-              <button className="bg-white text-teal-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center space-x-2">
+              <button className="bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center space-x-2">
                 <Phone className="w-5 h-5" />
                 <span>Sună acum: 0742 848 493</span>
               </button>
@@ -116,7 +116,7 @@ const Contact: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-teal-600 transition-colors flex items-center space-x-2">
+              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-800 transition-colors flex items-center space-x-2">
                 <MapPin className="w-5 h-5" />
                 <span>Vizitează-ne în Suceava</span>
               </button>

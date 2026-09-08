@@ -27,7 +27,7 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
   return (
     <header className="bg-white shadow-lg sticky top-0 z-50">
       {/* Top bar */}
-      <div className="bg-gradient-to-r from-teal-500 to-amber-400 text-white py-2">
+      <div className="bg-gradient-to-r from-blue-900 via-red-600 to-yellow-400 text-white py-2">
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm">
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
@@ -67,7 +67,7 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
             className="cursor-pointer group"
             onClick={() => handleNavigate('home')}
           >
-            <h1 className="text-3xl font-bold text-teal-600 font-playfair group-hover:text-teal-700 transition-colors">
+            <h1 className="text-3xl font-bold text-blue-800 font-playfair group-hover:text-red-600 transition-colors">
               Florăria Diva
             </h1>
             <p className="text-sm text-stone-500 -mt-1">Suceava</p>
@@ -82,8 +82,8 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                   onClick={() => handleNavigate(item.id)}
                   className={`px-3 py-2 rounded-lg transition-all duration-300 font-medium lg:px-4 ${
                     currentPage === item.id
-                      ? 'bg-teal-600 text-white'
-                      : 'text-stone-700 hover:bg-sky-50 hover:text-teal-600'
+                      ? 'bg-blue-800 text-white'
+                      : 'text-stone-700 hover:bg-yellow-50 hover:text-red-600'
                   }`}
                 >
                   {item.name}
@@ -119,8 +119,8 @@ const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                 onClick={() => handleNavigate(item.id)}
                 className={`block w-full text-left px-4 py-3 rounded-lg transition-all duration-300 ${
                   currentPage === item.id
-                    ? 'bg-teal-600 text-white'
-                    : 'text-stone-700 hover:bg-sky-50 hover:text-teal-600'
+                    ? 'bg-blue-800 text-white'
+                    : 'text-stone-700 hover:bg-yellow-50 hover:text-red-600'
                 }`}
               >
                 {item.name}

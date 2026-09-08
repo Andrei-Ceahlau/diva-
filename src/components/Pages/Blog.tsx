@@ -99,7 +99,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
   }, [activePost]);
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-sky-50">
+    <main className="min-h-screen bg-gradient-to-br from-blue-50 to-yellow-50">
       <section className="py-14 md:py-20">
         <div
           className={`mx-auto w-full px-4 sm:px-6 lg:px-8 ${
@@ -111,7 +111,7 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={closePost}
-                className="flex items-center gap-2 m-6 md:m-8 text-teal-600 font-medium hover:text-teal-700 transition-colors"
+                className="flex items-center gap-2 m-6 md:m-8 text-blue-800 font-medium hover:text-red-600 transition-colors"
               >
                 <ArrowLeft className="w-5 h-5" />
                 Înapoi la articole
@@ -142,17 +142,36 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
                     <p key={i}>{p}</p>
                   ))}
                 </div>
+                {activePost.extraImages && activePost.extraImages.length > 0 && (
+                  <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    {activePost.extraImages.map((img) => (
+                      <figure key={img.src} className="rounded-xl overflow-hidden bg-stone-50">
+                        <img
+                          src={img.src}
+                          alt={img.alt}
+                          className="w-full h-52 object-cover"
+                          loading="lazy"
+                        />
+                        {img.caption && (
+                          <figcaption className="p-3 text-sm text-stone-600 leading-relaxed">
+                            {img.caption}
+                          </figcaption>
+                        )}
+                      </figure>
+                    ))}
+                  </div>
+                )}
                 <div className="mt-10 pt-8 border-t border-stone-200 flex flex-col sm:flex-row gap-4">
                   <button
                     type="button"
-                    className="bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-teal-700 transition-colors"
+                    className="bg-blue-800 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-900 transition-colors"
                     onClick={() => onNavigate?.('catalog')}
                   >
                     Vezi catalogul
                   </button>
                   <button
                     type="button"
-                    className="border-2 border-teal-600 text-teal-600 px-6 py-3 rounded-lg font-semibold hover:bg-sky-50 transition-colors"
+                    className="border-2 border-blue-800 text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-50 transition-colors"
                     onClick={() => onNavigate?.('contact')}
                   >
                     Comandă sau întreabă-ne
@@ -163,15 +182,15 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
           ) : (
             <>
               <div className="text-center mb-12 md:mb-14">
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-teal-100 text-teal-600 mb-4">
+                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-yellow-100 text-red-600 mb-4">
                   <BookOpen className="w-7 h-7" />
                 </div>
                 <h1 className="text-4xl md:text-5xl font-bold text-stone-800 font-playfair mb-4">
-                  Blog <span className="text-teal-600">Florăria Diva</span>
+                  Blog <span className="text-red-600">Florăria Diva</span>
                 </h1>
                 <p className="text-stone-600 text-lg max-w-2xl mx-auto leading-relaxed">
-                  Ghiduri despre culorile florilor, buchete personalizate, nunți, premianți și
-                  cadouri — sfaturi practice de la Florăria Diva din Suceava.
+                  Ghiduri despre Back to School, culorile florilor, buchete personalizate, nunți,
+                  premianți și cadouri — sfaturi practice de la Florăria Diva din Suceava.
                 </p>
               </div>
               <div className="grid gap-6 lg:gap-8 grid-cols-1 sm:grid-cols-2 xl:grid-cols-2 max-w-5xl mx-auto w-full">
@@ -200,13 +219,13 @@ const Blog: React.FC<BlogProps> = ({ onNavigate }) => {
                           {post.readMinutes} min
                         </span>
                       </div>
-                      <h2 className="text-xl font-bold text-stone-800 font-playfair mb-3 group-hover:text-teal-700 transition-colors leading-snug">
+                      <h2 className="text-xl font-bold text-stone-800 font-playfair mb-3 group-hover:text-red-600 transition-colors leading-snug">
                         {post.title}
                       </h2>
                       <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-4 flex-1">
                         {post.excerpt}
                       </p>
-                      <span className="text-teal-600 font-semibold text-sm">
+                      <span className="text-blue-800 font-semibold text-sm">
                         Citește articolul →
                       </span>
                     </div>

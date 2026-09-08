@@ -432,5 +432,89 @@ export const products: Product[] = [
     name: "Buchet după Felul Omului",
     category: 'buchete de zi',
     image: "/images/buchete-personalizate-2.jpeg"
+  },
+  {
+    id: 73,
+    name: "Aranjament Back to School — Cutie Albastră",
+    category: 'back to school',
+    image: "/images/back-to-school-1.jpeg"
+  },
+  {
+    id: 74,
+    name: "Cutie Roz cu Pix — Prima Zi",
+    category: 'back to school',
+    image: "/images/back-to-school-2.jpeg"
+  },
+  {
+    id: 75,
+    name: "Aranjament Artist — Culori și Pensulă",
+    category: 'back to school',
+    image: "/images/back-to-school-3.jpeg"
+  },
+  {
+    id: 76,
+    name: "Cadou Profesor — Just For You",
+    category: 'back to school',
+    image: "/images/back-to-school-4.jpeg"
+  },
+  {
+    id: 77,
+    name: "Pungă Roșie cu Creion Galben",
+    category: 'back to school',
+    image: "/images/back-to-school-5.jpeg"
+  },
+  {
+    id: 78,
+    name: "Cutie Roz — Pix și Pensulă",
+    category: 'back to school',
+    image: "/images/back-to-school-6.jpeg"
+  },
+  {
+    id: 79,
+    name: "Buchet Prima Zi de Școală",
+    category: 'back to school',
+    image: "/images/back-to-school-7.jpeg"
+  },
+  {
+    id: 80,
+    name: "Aranjament Back to School — Semn Roșu",
+    category: 'back to school',
+    image: "/images/back-to-school-8.jpeg"
+  },
+  {
+    id: 81,
+    name: "Cutie ABC — Cadou pentru Profesor",
+    category: 'back to school',
+    image: "/images/back-to-school-9.jpeg"
+  },
+  {
+    id: 82,
+    name: "Coș Verde-Alb — Înapoi la Școală",
+    category: 'back to school',
+    image: "/images/back-to-school-10.jpeg"
+  },
+  {
+    id: 83,
+    name: "Pungă Lime cu Creion și Pensulă",
+    category: 'back to school',
+    image: "/images/back-to-school-11.jpeg"
+  },
+  {
+    id: 84,
+    name: "Aranjament de Masă — Culori de Toamnă",
+    category: 'back to school',
+    image: "/images/back-to-school-12.jpeg"
+  },
+  {
+    id: 85,
+    name: "Creion Floral — Cutie Tematică",
+    category: 'back to school',
+    image: "/images/back-to-school-13.jpeg"
+  },
+  {
+    id: 86,
+    name: "Căsuța Florală — Înapoi la Școală",
+    category: 'back to school',
+    image: "/images/back-to-school-14.jpeg"
   }
 ];

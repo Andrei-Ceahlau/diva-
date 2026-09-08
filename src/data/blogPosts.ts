@@ -2,6 +2,64 @@ import type { BlogPost } from '../types';
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'flori-back-to-school-suceava-prima-zi-profesori',
+    title:
+      'Back to School în Suceava: ce flori alegi pentru prima zi de școală, profesori și un început de an reușit',
+    excerpt:
+      'Ghid lung de septembrie de la Florăria Diva: buchete pentru copii în prima zi, cadouri pentru învățătoare și profesori, culori, dimensiuni, comenzi la timp și idei din noua colecție Back to School — cu creioane, pixuri, cutii ABC și aranjamente festive.',
+    date: '2026-09-06',
+    readMinutes: 14,
+    image: '/images/back-to-school-8.jpeg',
+    imageAlt:
+      'Aranjament floral Back to School cu semn roșu — colecție prima zi de școală la Florăria Diva Suceava',
+    paragraphs: [
+      'Septembrie are un ritm al lui, diferit de iunie. Nu mai e vorba de diplome și scenă, ci de ghiozdane noi, de primul sunet, de emoția din fața școlii și de un gest simplu: un buchet ținut în mână de un copil sau un cadou pus pe catedră pentru profesoară. La Florăria Diva din Suceava, începutul de an școlar e un sezon cu personalitate — colorat, practic și plin de detalii care spun „înapoi la școală” fără să pară un decor de magazin. Acest ghid te ajută să alegi florile potrivite pentru prima zi, pentru învățătoare, pentru diriginte sau pentru un profesor care merită un mulțumesc de start.',
+
+      'Back to School nu e același lucru cu finalul de an. În iunie, aranjamentele sunt festive, adesea albe-aurii, gândite pentru fotografii de festivitate. În septembrie, mesajul e altul: bun venit, curaj, recunoștință, un început curat. Culorile pot fi mai îndrăznețe — albastru de caiet, galben de creion, roșu de măr, roz vesel, verde de frunză nouă. Florile rămân elegante, dar ambalajul și detaliile (un creion, un pix, literele ABC, o cutie tematică) le fac imediat recunoscute ca „flori de școală”, nu ca un buchet generic de zi.',
+
+      'Pentru copiii care duc flori în prima zi, regula de aur e simplitatea. Buchetul trebuie să fie ușor, compact și ușor de ținut cu o mână — cealaltă e ocupată de ghiozdan, de mână de părinte sau de o felicitare. Evită aranjamentele foarte înalte sau grele; un buchet mediu, rotund, cu ambalaj colorat și o fundă bine legată e suficient ca să se vadă frumos la poze și să nu obosească un copil de clasa pregătitoare sau a I-a. Dacă vrei un plus tematic, putem adăuga un detaliu discret: un creion, un pix sau o etichetă cu numele.',
+
+      'Învățătoarelor și educatoarelor li se potrivesc cadouri calde, vesele, nu neapărat romantice. Roz, piersică, galben, alb cu accente colorate și verdeață proaspătă transmit apreciere fără mesaj de cuplu. O cutie sau o pungă cu mâner e adesea mai practică decât un buchet clasic: se așază pe catedră, nu trebuie ținută în brațe toată dimineața și rezistă mai bine până ajunge acasă. În colecția Back to School avem cutii roz, pungi lime sau roșii, coșuri și aranjamente de masă gândite exact pentru acest moment.',
+
+      'Profesorilor de gimnaziu sau liceu li se potrivește un ton puțin mai matur: un aranjament „Just for you”, o cutie ABC, un mix echilibrat în cutie pătrată sau un vas de masă cu culori de toamnă timpurie. Aici merită evitat excesul de jucării sau detalii prea copilărești, dacă știi că persoana are un stil clasic. În schimb, un creion sau o pensulă integrată elegant într-un buchet colorat rămâne un semn clar de început de an, fără să scadă calitatea florală. Dacă mai mulți părinți fac un cadou comun, putem pregăti un aranjament mai generos, cu mesaj comun.',
+
+      'Culorile au logică în septembrie. Albastrul sugerează caiet nou, ordine, început. Galbenul e energie, soare, „bravo, hai la treabă”. Roșul — folosit cu măsură — aduce festivitate și curaj, nu neapărat romantism, mai ales când e însoțit de un semn Back to School sau de un creion galben. Rozul și piersica sunt sigure pentru doamna învățătoare. Albul cu verdeață rămâne alegerea elegantă când nu știi gusturile destinatei. La Florăria Diva combinăm aceste nuanțe cu flori de sezon disponibile în Suceava, ca aranjamentul să arate viu, nu „din catalog generic”.',
+
+      'Detaliile tematice fac diferența între un buchet frumos și un cadou de prima zi. În pozele noi din florărie vei vedea creioane, pixuri, pensule, tuburi de culoare, fluturi decorativi, litere ABC și cutii în formă de creion sau căsuță. Nu le punem la întâmplare: le ancorăm în aranjament astfel încât să nu cadă, să nu zgârie și să nu umbrească florile. Dacă preferi un cadou mai discret, putem păstra doar o fundă în culorile școlii sau o etichetă scrisă de mână. Spune-ne la comandă cât de „școlar” vrei să fie mesajul.',
+
+      'Cât de devreme comanzi? În Suceava, prima săptămână din septembrie e aglomerată: mulți părinți caută același tip de buchet, în aceleași două-trei zile. Ideal e să ne suni cu 2–4 zile înainte de deschiderea anului sau chiar o săptămână dacă vrei mai multe buchete identice pentru frați, veri sau o clasă. Pentru urgențe în dimineața primei zile, verificăm stocul — uneori putem pregăti un model din colecție în aceeași dimineață, dar nu promitem ce nu avem pe masă. Telefonul rămâne 0742 848 493, iar florăria e pe Strada Universității.',
+
+      'Dimensiunea contează mai mult decât crezi. Un copil de 6 ani cu un aranjament de 50 cm arată copleșit în fotografii și risște să scape florile pe treptele școlii. Un profesor care primește trei buchete uriașe într-o dimineață nu are unde să le pună. Soluția: un buchet sau o cutie medie, bine hidratată, cu ambalaj care ține forma. Dacă vrei să impresionezi, alege calitatea florilor și un detaliu tematic, nu volumul. În catalog, la „Back to School · Prima zi”, vezi modele reale — de la cutia albastră cu semnul Back to School până la punga cu creion sau căsuța florală.',
+
+      'Există și varianta „flori + ceva util”: un aranjament în cutie care rămâne pe birou, un coș cu verdeață care ține mai multe zile, sau un vas de masă cu accente de toamnă (galben, coral, frunze burgundy) pentru catedra sau cancelarie. Acestea sunt cadouri care nu se ofilesc în două ore de soare pe holul școlii. Îți explicăm la predare cum le uzi și unde le ții — departe de calorifer și de soarele de amiază de pe pervaz.',
+
+      'Dacă ești bunic, naș sau prieten de familie, nu trebuie să știi programa școlară ca să alegi bine. Întreabă vârsta copilului, dacă florile merg la doamna învățătoare sau rămân acasă ca „buchet de început”, și dacă există vreo culoare preferată. Noi transformăm aceste trei informații într-o propunere concretă. Poți porni de la un model din colecție și îl adaptăm: mai mic, mai pastel, fără pix, cu mesaj scris, cu fundă în culorile școlii.',
+
+      'Colecția Back to School 2026 de la Florăria Diva e făcută din aranjamente reale, fotografiate recent — nu imagini de stoc. Vei găsi cutia albastră cu textul Back to School, cutii roz cu pix verde, aranjamente de artist cu pensulă și tub de culoare, punga roșie cu creion galben, semnul festiv roșu, cutia ABC, coșul alb-verde, punga lime și cutiile în formă de creion sau căsuță. Sunt puncte de plecare. Dacă vrei ceva „ca în poză, dar pentru un băiat” sau „mai elegant, pentru dirigintă”, o spunem pe loc și ajustăm.',
+
+      'Pe prima pagină a site-ului am pus câteva dintre aceste modele ca să vezi logica sezonului: culoare, temă, bucurie de început. În catalog le găsești pe toate, filtrate la categoria Back to School. Iar dacă încă eziți între un buchet de zi clasic și unul tematic, articolul nostru despre buchete personalizate după starea zilei te poate ajuta — septembrie e, până la urmă, și o stare: emoție, mândrie, un nou început.',
+
+      'Pe scurt: pentru copii — buchete medii, ușoare, colorate; pentru învățătoare — cutii vesele, practice, cu detalii de școală; pentru profesori — aranjamente mai calme, eventual comune din partea clasei. Comandă din timp, spune-ne vârsta și destinația florilor, iar echipa Florăriei Diva din Suceava îți pregătește un Back to School care arată bine în mână, pe catedră și în fotografii. Te așteptăm pe Strada Universității sau la 0742 848 493 — să înceapă anul cu flori proaspete.',
+    ],
+    extraImages: [
+      {
+        src: '/images/back-to-school-1.jpeg',
+        alt: 'Cutie albastră Back to School — aranjament floral Florăria Diva Suceava',
+        caption: 'Cutia albastră cu mesajul Back to School — un cadou care se recunoaște dintr-o privire.',
+      },
+      {
+        src: '/images/back-to-school-9.jpeg',
+        alt: 'Cutie ABC pentru profesor — Florăria Diva Suceava',
+        caption: 'Cutia ABC: potrivită pe catedră, pentru învățătoare sau diriginte.',
+      },
+      {
+        src: '/images/back-to-school-5.jpeg',
+        alt: 'Pungă roșie cu creion galben — flori prima zi de școală',
+        caption: 'Punga roșie cu creion galben: ușor de ținut de un copil în prima zi.',
+      },
+    ],
+  },
+  {
     id: 'semnificatia-culorilor-florilor-ghid-cadou',
     title:
       'Semnificația culorilor florilor: ce spune fiecare nuanță când oferi un buchet cadou',

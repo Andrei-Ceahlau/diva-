@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useSeo } from '../../hooks/useSeo';
 import { PAGE_SEO } from '../../constants/seo';
 import { products } from '../../data/products';
@@ -14,6 +14,7 @@ const categoryLabels: Record<string, string> = {
   botez: 'Botez',
   iarna: 'Iarnă',
   'final de scoala': 'Final de școală',
+  'back to school': 'Back to School',
 };
 
 const categoryDescriptions: Record<string, string> = {
@@ -21,6 +22,8 @@ const categoryDescriptions: Record<string, string> = {
     'Putem realiza buchete în funcție de starea ta de zi — veselă, romantică, calmă sau energică — și după felul omului: elegant, boem, clasic sau plin de culoare. Inspiră-te din modelele noastre și spune-ne la comandă ce simți; creăm aranjamente unice, proaspete, în Suceava.',
   'final de scoala':
     'Buchete și aranjamente festive pentru elevii premianți și absolvenți — combinații elegante în alb, auriu și culori vii, perfecte pentru festivitățile de sfârșit de an școlar. Personalizăm mesajul și dimensiunea după vârsta copilului și ocazia din Suceava.',
+  'back to school':
+    'Colecție de septembrie: aranjamente colorate pentru prima zi de școală, cadouri pentru profesori și învățătoare, cutii ABC, creioane florale și buchete ușor de ținut de copii. Personalizăm mesajul, dimensiunea și detaliile tematice — la Florăria Diva din Suceava.',
 };
 
 function getCategoryLabel(category: Product['category']): string {
@@ -38,6 +41,11 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
 
   const categories = [
     { id: 'all', name: 'Toate produsele', count: products.length },
+    {
+      id: 'back to school',
+      name: 'Back to School · Prima zi',
+      count: products.filter(p => p.category === 'back to school').length,
+    },
     { id: 'nunta', name: 'Nunți', count: products.filter(p => p.category === 'nunta').length },
     { id: 'botez', name: 'Botezuri', count: products.filter(p => p.category === 'botez').length },
     { id: 'aniversare', name: 'Aniversări', count: products.filter(p => p.category === 'aniversare').length },
@@ -61,6 +69,13 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
     }
   };
 
+  useEffect(() => {
+    const hash = window.location.hash.replace(/^#/, '');
+    if (hash === 'catalog/back-to-school') {
+      handleCategoryChange('back to school');
+    }
+  }, []);
+
   const handleOrderClick = () => {
     if (onNavigate) {
       onNavigate('orders');
@@ -68,17 +83,17 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-stone-50 to-sky-50">
+    <main className="min-h-screen bg-gradient-to-br from-blue-50 to-yellow-50">
       {/* Hero Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h1 className="text-5xl font-bold text-stone-800 font-playfair mb-4">
-              Catalog <span className="text-teal-600">Buchete</span>
+              Catalog <span className="text-red-600">Buchete</span>
             </h1>
             <p className="text-xl text-stone-600 max-w-2xl mx-auto">
-              Descoperă colecția noastră de buchete și aranjamente florale de vară — nunți, botezuri,
-              aniversări și cadouri colorate, create în Suceava la Florăria Diva.
+              Descoperă colecția Florăriei Diva din Suceava — inclusiv noul Back to School pentru
+              prima zi de școală și profesori, plus nunți, botezuri, aniversări și cadouri de zi.
             </p>
           </div>
         </div>
@@ -94,8 +109,8 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                 onClick={() => handleCategoryChange(category.id)}
                 className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
                   selectedCategory === category.id
-                    ? 'bg-teal-600 text-white shadow-lg'
-                    : 'bg-stone-100 text-stone-700 hover:bg-teal-100 hover:text-teal-700'
+                    ? 'bg-blue-800 text-white shadow-lg'
+                    : 'bg-yellow-50 text-stone-700 hover:bg-blue-100 hover:text-blue-900'
                 }`}
               >
                 {category.name} ({category.count})
@@ -123,7 +138,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                     className="w-full h-64 object-contain bg-white hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-4 right-4">
-                    <span className="bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                    <span className="bg-blue-800 text-white px-3 py-1 rounded-full text-sm font-semibold">
                       {getCategoryLabel(product.category)}
                     </span>
                   </div>
@@ -133,7 +148,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
                   <div className="flex justify-center">
                     <button 
                       onClick={handleOrderClick}
-                      className="bg-teal-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-teal-700 transition-colors"
+                      className="bg-blue-800 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-900 transition-colors"
                     >
                       Comandă
                     </button>
@@ -146,7 +161,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-teal-500 to-amber-400">
+      <section className="py-16 bg-gradient-to-r from-blue-900 via-red-600 to-yellow-400">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold text-white font-playfair mb-4">
             Nu ai găsit ce căutai?
@@ -157,7 +172,7 @@ const Catalog: React.FC<CatalogProps> = ({ onNavigate }) => {
           </p>
           <button 
             onClick={() => onNavigate && onNavigate('contact')}
-            className="bg-white text-teal-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+            className="bg-white text-blue-800 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
           >
             Contactează-ne
           </button>
